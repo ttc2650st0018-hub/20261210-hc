@@ -1,0 +1,126 @@
+@charset "utf-8";
+
+html{
+    font-size: 100%;
+}
+body{
+    font-family: sans-serif;
+    color: #707070;
+}
+
+img{
+    max-width: 100%;
+    vertical-align: bottom;
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+a:hover{
+    opacity: 0.7;
+}
+
+
+
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 35px 20px;
+}
+header .logo{
+    max-width: 190px;
+    line-height: 0;
+}
+header .logo a{
+    display: block;
+}
+header nav ul{
+    display: flex;
+    align-items: center;
+}
+header nav li{
+    font-size: 14px;
+    margin-left: 40px;
+}
+
+
+
+
+.main-visual{
+    margin-bottom: 80px;
+}
+.main-visual img{
+    display: block;
+    margin: 0 auto;
+    width: 100%;
+}
+.introduction{
+    margin-bottom: 80px;
+    text-align: center;
+}
+.introduction .catchphrase{
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+.introduction .text{
+    font-size: 14px;
+}
+
+
+
+
+
+
+#profile{
+    display: flex;
+    align-items: center;
+    margin-bottom: 120px;
+    width: 100%;
+}
+#profile .img{
+    width: auto;
+    margin-left: 580px;
+    width: auto;
+}
+#profile .detail{
+    width: auto;
+    padding-left: 80px;
+}
+#prifile .detail p{
+    font-size: 14px;
+    line-height: 2;
+}
+
+
+
+
+
+
+.works-list{
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+.works-list li{
+    width: auto;
+    margin-right: 2%;
+    margin-left: 2%;
+}
+
+
+
+
+
+footer{
+    font-size: 12px;
+    padding-bottom: 20px;
+    text-align: center;
+}
+footer .copyright{
+    font-size: 1em;
+}
